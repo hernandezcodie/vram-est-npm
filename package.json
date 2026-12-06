@@ -1,0 +1,46 @@
+{
+  "name": "vram-est",
+  "version": "1.0.0",
+  "description": "Estimate the VRAM needed to run a HuggingFace model.",
+  "keywords": [
+    "vram",
+    "huggingface",
+    "gpu",
+    "memory",
+    "llm"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "VRAM Est Contributors",
+    "email": "hernandezcodie8@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hernandezcodie/vram-est-npm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hernandezcodie/vram-est-npm/issues"
+  },
+  "homepage": "https://github.com/hernandezcodie/vram-est-npm#readme",
+  "bin": {
+    "vram-est": "bin/vram-est.js"
+  },
+  "main": "lib/estimate.js",
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "PRIVACY.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
